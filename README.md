@@ -82,8 +82,8 @@ Editorial categories below are **deliberately separated**. A submitted or accept
 
 | Research | Journal / most recently confirmed stage | Evidence and code |
 |:--|:--|:--|
-| **Paddy Doctor — cultivar-associated domain shift with exact age matching** | *SN Computer Science* · **submitted 21 Nov 2026**, ID **SNCS-D-26-10844** · *New Submission* on submission date | [Project + Zenodo record](https://github.com/Julians30/paddydoctor-cultivar-phenology-shift) |
-| **Low-cost multisensor banana ripeness under experiment shift** | *SN Computer Science* · submitted 13 Nov 2026, ID **SNCS-D-26-10441** · *Reviewers Assigned* on 19 Nov 2026 | [Project](https://github.com/Julians30/banana-ripeness-experiment-shift) |
+| **Paddy Doctor — cultivar-associated domain shift with exact age matching** | *SN Computer Science* · **initial date submitted: 24 Nov 2026**, ID **SNCS-D-26-10844** · **Reviewers Assigned** (status date: **29 Nov 2026**) | [Project + Zenodo record](https://github.com/Julians30/paddydoctor-cultivar-phenology-shift) |
+| **Low-cost multisensor banana ripeness under experiment shift** | *SN Computer Science* · initial date submitted: 13 Nov 2026, ID **SNCS-D-26-10441** · **Reviewers Assigned** (status date: **29 Nov 2026**) | [Project](https://github.com/Julians30/banana-ripeness-experiment-shift) |
 | **Pig instance segmentation with compute-matched and date-disjoint evaluation** | *Machine Vision and Applications* · *With Editor* as reported 20 Nov 2026 | [Project + Zenodo record](https://github.com/Julians30/pig-instance-segmentation-reliability) |
 | **Persimmon storage-time modeling from hyperspectral images** | Manuscript in editorial cycle; project README records a *Foods* submission as of 14 Nov 2026; **latest destination/status to be reconfirmed** | [Project](https://github.com/Julians30/persimmon-hsi-longitudinal-tracking) |
 
@@ -152,8 +152,8 @@ Los estudios abarcan arroz, frijol, maíz, banano, huevos, cebada, kaki, leche b
 
 ### Manuscritos recientes
 
-- **Arroz Paddy Doctor:** enviado a *SN Computer Science* el **21/11/2026** (SNCS-D-26-10844); registro inicial *New Submission*.
-- **Banano multisensor:** enviado a *SN Computer Science* el **13/11/2026** (SNCS-D-26-10441); *Reviewers Assigned* desde el 19/11/2026.
+- **Arroz Paddy Doctor:** *SN Computer Science*, SNCS-D-26-10844; **fecha inicial registrada: 24/11/2026**; **Reviewers Assigned** desde el **29/11/2026**.
+- **Banano multisensor:** *SN Computer Science*, SNCS-D-26-10441; **fecha inicial registrada: 13/11/2026**; **Reviewers Assigned** con fecha de estado **29/11/2026**.
 - **Segmentación de cerdos:** enviado a *Machine Vision and Applications*; último estado informado *With Editor*.
 - **Maíz y kaki:** consultar sus repositorios para la versión de manuscrito, archivo de evidencias y últimas observaciones editoriales; no se afirma aceptación sin confirmación.
 
@@ -162,5 +162,5 @@ También se documentan artículos **publicados**, trabajos **aceptados en proces
 **Colaboración:** [Correo institucional](mailto:jcoronel1@utmachala.edu.ec) · [ORCID](https://orcid.org/0000-0002-7883-5388) · [Repositorio de publicaciones](PUBLICATIONS.bib).
 
 <div align="center">
-  <sub>Research profile curated 27 November 2026 · Editorial statuses are evidence snapshots and may change.</sub>
+  <sub>Research profile updated 5 December 2026 · Editorial statuses are dated snapshots from the author dashboard, not live tracking.</sub>
 </div>
