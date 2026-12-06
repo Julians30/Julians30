@@ -14,7 +14,7 @@
 [![Email](https://img.shields.io/badge/Contact-UTMACH-1F3A5F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jcoronel1@utmachala.edu.ec)
 [![Institution](https://img.shields.io/badge/Universidad-T%C3%A9cnica%20de%20Machala-2F855A?style=for-the-badge)](https://www.utmachala.edu.ec)
 
-**[Research program](#research-program) · [Selected projects](#selected-research-and-editorial-status) · [Reproducibility](#research-standards) · [Español](#resumen-en-español)**
+**[Research program](#research-program) · [Articles & journals](#research-publications-and-editorial-status) · [Reproducibility](#research-standards) · [Español](#resumen-en-español)**
 
 </div>
 
@@ -54,38 +54,51 @@ flowchart LR
 
 *This is the methodological logic connecting the projects, not a claim that every study has completed external field validation.*
 
-## Selected research and editorial status
+## Research publications and editorial status
 
-Editorial categories below are **deliberately separated**. A submitted or accepted manuscript is not described as published without an official publication record. Statuses are dated snapshots, not live journal-system feeds.
+**2026 research portfolio:** **3 journal articles published** · **4 manuscripts accepted (publication metadata pending)** · **4 manuscripts submitted and in editorial processing**. A **2018 published journal article** is listed separately as an earlier contribution. These are **11 distinct 2026 works**, not 11 published papers.
 
-### Published research
+The journal or publishing series is stated for every work. Statuses are **dated evidence snapshots**, not live editorial tracking. **Accepted ≠ Published; Reviewers Assigned ≠ Under Review completed; a Zenodo software DOI ≠ an article DOI.**
 
-| Work | Publication | Evidence |
+### Published journal articles
+
+| Article / research contribution | Journal and year | Article DOI and research materials |
 |:--|:--|:--|
-| **Comparative Evaluation of Machine Learning Algorithms for the Identification and Morphological Classification of Rice Grains** | *AgriEngineering* (2026), 8(3), 100 | [Article DOI](https://doi.org/10.3390/agriengineering8030100) · [Code](https://github.com/Julians30/iniap-rice-ml-classification) |
-| **Determination of egg storage time at room temperature using a low-cost NIR spectrometer and machine learning techniques** | *Computers and Electronics in Agriculture* (2018), 145, 1–10 | [Article DOI](https://doi.org/10.1016/j.compag.2017.12.030) |
-| **Heterogeneidad socioeconómica y protección económica de los adultos mayores en Ecuador** | *Multidisciplinary Latin American Journal* (2026), 4(3), 398–433 | [Article DOI](https://doi.org/10.62131/MLAJ-V4-N3-028) · [Research repository](https://github.com/Julians30/enemdu-2025-economic-protection-older-adults) |
-| **Class–Source Confounding and Task-Dependent Architecture Rankings in a Multi-Source Benchmark for Maize Disease and Pest Image Classification** | *AgriEngineering* (2026), 8(12), 515 | [Article DOI](https://doi.org/10.3390/agriengineering8120515) · [Code](https://github.com/Julians30/maize-class-source-domain-shift) |
+| **Class–Source Confounding and Task-Dependent Architecture Rankings in a Multi-Source Benchmark for Maize Disease and Pest Image Classification** | **AgriEngineering** (2026), **8**(12), 515 · Published **27 Nov 2026** | [Article DOI](https://doi.org/10.3390/agriengineering8120515) · [Code & evidence](https://github.com/Julians30/maize-class-source-domain-shift) |
+| **Comparative Evaluation of Machine Learning Algorithms for the Identification and Morphological Classification of Rice Grains** | **AgriEngineering** (2026), **8**(3), 100 | [Article DOI](https://doi.org/10.3390/agriengineering8030100) · [Code](https://github.com/Julians30/iniap-rice-ml-classification) |
+| **Heterogeneidad socioeconómica y protección económica de los adultos mayores en Ecuador: segmentación y clasificación mediante aprendizaje automático a partir de la ENEMDU 2025** | **Multidisciplinary Latin American Journal (MLAJ)** (2026), **4**(3), 398–433 · Published **13 Nov 2026** | [Article DOI](https://doi.org/10.62131/MLAJ-V4-N3-028) · [Code & evidence](https://github.com/Julians30/enemdu-2025-economic-protection-older-adults) |
 
-[Selected published-article citations (BibTeX)](PUBLICATIONS.bib)
+**Earlier published contribution**
 
-### Accepted — publication metadata pending
-
-| Research | Editorial record reported in project documentation | Reproducibility |
+| Article | Journal and year | Article DOI |
 |:--|:--|:--|
-| **Reliable morphometric classification of INIAP dry bean cultivars (TabPFN, calibration and selective prediction)** | Accepted, *AgriEngineering*, 18 Nov 2026; ID agriengineering-4634256 | [Repository](https://github.com/Julians30/INIAP-Dry-Bean-Morphometric-Classification) |
-| **Leakage-safe shell-egg storage-time estimation from portable NIR spectra** | Accepted, *AgriEngineering*; journal DOI pending in repository | [Repository](https://github.com/Julians30/Leakage-Safe-Shell-Egg-Storage-Time-Estimation-from-Portable-NIR-Spectra) |
-| **Geometric invariance and representation sufficiency in bean and rice classification** | Accepted, *AgriEngineering*, as reported by the project authors; journal DOI pending | [Repository](https://github.com/Julians30/geometric-invariance-bean-rice) |
-| **Grouped validation of barley moisture-exposure stages from NIR spectra** | Accepted, Springer *Communications in Computer and Information Science*; DOI pending | [Repository](https://github.com/Julians30/barley-nir-stage-benchmark) |
+| **Determination of egg storage time at room temperature using a low-cost NIR spectrometer and machine learning techniques** | **Computers and Electronics in Agriculture** (2018), **145**, 1–10 | [Article DOI](https://doi.org/10.1016/j.compag.2017.12.030) |
 
-### Submitted and undergoing editorial processing
+[Downloadable selected published references (BibTeX)](PUBLICATIONS.bib). The published works above have journal article DOIs; the archived research-code DOIs, where available, are separate.
 
-| Research | Journal / most recently confirmed stage | Evidence and code |
+### Accepted manuscripts — not yet listed as published
+
+| Manuscript / research contribution | Journal or publishing series | Last documented status · evidence |
 |:--|:--|:--|
-| **Paddy Doctor — cultivar-associated domain shift with exact age matching** | *SN Computer Science* · **initial date submitted: 24 Nov 2026**, ID **SNCS-D-26-10844** · **Reviewers Assigned** (status date: **29 Nov 2026**) | [Project + Zenodo record](https://github.com/Julians30/paddydoctor-cultivar-phenology-shift) |
-| **Low-cost multisensor banana ripeness under experiment shift** | *SN Computer Science* · initial date submitted: 13 Nov 2026, ID **SNCS-D-26-10441** · **Reviewers Assigned** (status date: **29 Nov 2026**) | [Project](https://github.com/Julians30/banana-ripeness-experiment-shift) |
-| **Pig instance segmentation with compute-matched and date-disjoint evaluation** | *Machine Vision and Applications* · *With Editor* as reported 20 Nov 2026 | [Project + Zenodo record](https://github.com/Julians30/pig-instance-segmentation-reliability) |
-| **Persimmon storage-time modeling from hyperspectral images** | *Journal of Food Measurement and Characterization* (Springer Nature) · **submitted 5 Dec 2026**, ID **SEIN-D-26-05814** · **Submitted** (status date: 5 Dec 2026) | [Project + Zenodo archive](https://github.com/Julians30/persimmon-hsi-longitudinal-tracking) |
+| **Reliable Morphometric Classification of INIAP Dry Bean Cultivars Using Artificial Intelligence: TabPFN, Calibration, Selective Prediction, and Redundancy Ablation** | **AgriEngineering** (MDPI) | **Accepted 18 Nov 2026** · Manuscript **agriengineering-4634256** · [Repository](https://github.com/Julians30/INIAP-Dry-Bean-Morphometric-Classification) |
+| **Leakage-Safe Estimation of Shell-Egg Storage Time from Portable NIR Spectra** | **AgriEngineering** (MDPI) | **Accepted**, as recorded **24 Oct 2026** · Manuscript **agriengineering-4569691** · [Repository](https://github.com/Julians30/Leakage-Safe-Shell-Egg-Storage-Time-Estimation-from-Portable-NIR-Spectra) |
+| **Geometric Invariance and Representation Sufficiency in Morphometric Bean and Rice Classification** | **AgriEngineering** (MDPI) | **Accepted**, as reported **30 Oct 2026** · [Repository](https://github.com/Julians30/geometric-invariance-bean-rice) |
+| **Grouped Validation of Machine Learning for Moisture Exposure Stage Estimation in Barley Using NIR Spectra** | **Communications in Computer and Information Science (CCIS), Springer** — a proceedings/book series, **not a journal** | **Accepted**, as recorded **24 Oct 2026** · [Repository](https://github.com/Julians30/barley-nir-stage-benchmark) |
+
+**Publication record pending:** No final journal/article DOI is asserted for these four works. The associated repositories contain the most recent documented acceptance records; update the bibliographic entries when the final versions of record are available.
+
+### Submitted manuscripts — editorial decisions pending
+
+| Manuscript / research contribution | Journal | Submitted · last confirmed status |
+|:--|:--|:--|
+| **Reliability of deep vision models under cultivar-associated domain shift in rice plant-health classification with exact age matching** | **SN Computer Science** (Springer Nature) | **24 Nov 2026** · **SNCS-D-26-10844** · **Reviewers Assigned** (status date **29 Nov 2026**) · [Repository](https://github.com/Julians30/paddydoctor-cultivar-phenology-shift) |
+| **Experiment Shift in Low-Cost Multisensor Banana Ripeness Classification: Leakage-Safe Diagnosis and a Prospective Per-Band Gain Correction** | **SN Computer Science** (Springer Nature) | **13 Nov 2026** · **SNCS-D-26-10441** · **Reviewers Assigned** (status date **29 Nov 2026**) · [Repository](https://github.com/Julians30/banana-ripeness-experiment-shift) |
+| **Selecting pig instance segmentation models for farm monitoring: compute-matched and date-disjoint evidence from YOLO11, YOLO26 and Mask R-CNN** | **Machine Vision and Applications** (Springer Nature) | **With Editor** (last author-reported snapshot **20 Nov 2026**; exact initial submission date not independently recorded here) · [Repository](https://github.com/Julians30/pig-instance-segmentation-reliability) |
+| **Fruit-Disjoint and Matched-Null Validation of Baseline-Referenced Hyperspectral Models for Tracking Persimmon Storage Time** | **Journal of Food Measurement and Characterization** (Springer Nature) | **5 Dec 2026** · **SEIN-D-26-05814** · **Submitted** (status date **5 Dec 2026**) · [Repository & Zenodo](https://github.com/Julians30/persimmon-hsi-longitudinal-tracking) |
+
+**Editorial-title note:** The banana title above is the title shown in the *SN Computer Science* author dashboard. The reproducibility repository retains a longer historical project title. The persimmon study was **not submitted to Foods**; the confirmed editorial destination is *Journal of Food Measurement and Characterization*.
+
+**Reporting note:** All statuses represent the latest confirmed information available **as of 5 December 2026**. No journal acceptance is inferred merely from reviewer assignment or an editor handling the manuscript. Applications, teaching materials, books and works still in preparation are shown separately below.
 
 ### Reproducible projects and prototypes
 
@@ -150,14 +163,27 @@ El objetivo no es únicamente desarrollar modelos con métricas elevadas, sino d
 
 Los estudios abarcan arroz, frijol, maíz, banano, huevos, cebada, kaki, leche bovina y segmentación de cerdos. Cada repositorio distingue los resultados registrados de las verificaciones reproducidas, así como el alcance experimental de sus conclusiones.
 
-### Manuscritos recientes
+### Publicaciones y revistas — cierre de 2026
 
-- **Arroz Paddy Doctor:** *SN Computer Science*, SNCS-D-26-10844; **fecha inicial registrada: 24/11/2026**; **Reviewers Assigned** desde el **29/11/2026**.
-- **Banano multisensor:** *SN Computer Science*, SNCS-D-26-10441; **fecha inicial registrada: 13/11/2026**; **Reviewers Assigned** con fecha de estado **29/11/2026**.
-- **Segmentación de cerdos:** enviado a *Machine Vision and Applications*; último estado informado *With Editor*.
-- **Caqui (kaki):** enviado a *Journal of Food Measurement and Characterization* el **05/12/2026**, ID **SEIN-D-26-05814**; estado **Submitted** (05/12/2026). El trabajo de **maíz** se encuentra publicado en *AgriEngineering* (2026), 8(12), 515.
+El portafolio registra **3 artículos publicados en 2026, 4 aceptados pendientes de publicación y 4 enviados a revistas en evaluación editorial**. También incluye un artículo publicado en 2018, como antecedente científico.
 
-También se documentan artículos **publicados**, trabajos **aceptados en proceso de producción**, materiales docentes y aplicaciones experimentales. Los estados editoriales se actualizan como registros fechados; no constituyen seguimiento automático en tiempo real.
+| Investigación | Revista / editorial | Situación al 5 de diciembre de 2026 |
+|:--|:--|:--|
+| **Maíz: confusión clase–fuente y cambio de dominio** | **AgriEngineering** | **Publicado** (27/11/2026) · [DOI](https://doi.org/10.3390/agriengineering8120515) |
+| **Arroz INIAP: clasificación morfométrica** | **AgriEngineering** | **Publicado** (2026) · [DOI](https://doi.org/10.3390/agriengineering8030100) |
+| **Adultos mayores: segmentación socioeconómica ENEMDU** | **Multidisciplinary Latin American Journal** | **Publicado** (13/11/2026) · [DOI](https://doi.org/10.62131/MLAJ-V4-N3-028) |
+| **Frijol INIAP: TabPFN y calibración** | **AgriEngineering** | **Aceptado** (18/11/2026) |
+| **Huevos: estimación del tiempo de almacenamiento por NIR** | **AgriEngineering** | **Aceptado** |
+| **Frijol y arroz: invariancia geométrica** | **AgriEngineering** | **Aceptado** |
+| **Cebada: validación agrupada con NIR** | **Springer CCIS** (serie editorial, no revista) | **Aceptado** |
+| **Arroz Paddy Doctor: cambio de dominio** | **SN Computer Science** | **Reviewers Assigned** · SNCS-D-26-10844 |
+| **Banano: clasificación multisensor** | **SN Computer Science** | **Reviewers Assigned** · SNCS-D-26-10441 |
+| **Cerdos: segmentación de instancias** | **Machine Vision and Applications** | **With Editor** (último dato informado) |
+| **Caqui: modelos hiperespectrales** | **Journal of Food Measurement and Characterization** | **Submitted** (05/12/2026) · SEIN-D-26-05814 |
+
+**Antecedente publicado (2018):** *Determination of egg storage time at room temperature using a low-cost NIR spectrometer and machine learning techniques*, **Computers and Electronics in Agriculture**, [DOI 10.1016/j.compag.2017.12.030](https://doi.org/10.1016/j.compag.2017.12.030).
+
+Los títulos completos, fechas editoriales confirmadas, DOI y enlaces a los repositorios aparecen en las [tablas académicas anteriores](#research-publications-and-editorial-status). La aceptación de un manuscrito **no equivale** a su publicación definitiva.
 
 **Colaboración:** [Correo institucional](mailto:jcoronel1@utmachala.edu.ec) · [ORCID](https://orcid.org/0000-0002-7883-5388) · [Repositorio de publicaciones](PUBLICATIONS.bib).
 
