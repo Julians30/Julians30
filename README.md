@@ -85,7 +85,7 @@ Editorial categories below are **deliberately separated**. A submitted or accept
 | **Paddy Doctor — cultivar-associated domain shift with exact age matching** | *SN Computer Science* · **initial date submitted: 24 Nov 2026**, ID **SNCS-D-26-10844** · **Reviewers Assigned** (status date: **29 Nov 2026**) | [Project + Zenodo record](https://github.com/Julians30/paddydoctor-cultivar-phenology-shift) |
 | **Low-cost multisensor banana ripeness under experiment shift** | *SN Computer Science* · initial date submitted: 13 Nov 2026, ID **SNCS-D-26-10441** · **Reviewers Assigned** (status date: **29 Nov 2026**) | [Project](https://github.com/Julians30/banana-ripeness-experiment-shift) |
 | **Pig instance segmentation with compute-matched and date-disjoint evaluation** | *Machine Vision and Applications* · *With Editor* as reported 20 Nov 2026 | [Project + Zenodo record](https://github.com/Julians30/pig-instance-segmentation-reliability) |
-| **Persimmon storage-time modeling from hyperspectral images** | Manuscript in editorial cycle; project README records a *Foods* submission as of 14 Nov 2026; **latest destination/status to be reconfirmed** | [Project](https://github.com/Julians30/persimmon-hsi-longitudinal-tracking) |
+| **Persimmon storage-time modeling from hyperspectral images** | *Journal of Food Measurement and Characterization* (Springer Nature) · **submitted 5 Dec 2026**, ID **SEIN-D-26-05814** · **Submitted** (status date: 5 Dec 2026) | [Project + Zenodo archive](https://github.com/Julians30/persimmon-hsi-longitudinal-tracking) |
 
 ### Reproducible projects and prototypes
 
@@ -155,7 +155,7 @@ Los estudios abarcan arroz, frijol, maíz, banano, huevos, cebada, kaki, leche b
 - **Arroz Paddy Doctor:** *SN Computer Science*, SNCS-D-26-10844; **fecha inicial registrada: 24/11/2026**; **Reviewers Assigned** desde el **29/11/2026**.
 - **Banano multisensor:** *SN Computer Science*, SNCS-D-26-10441; **fecha inicial registrada: 13/11/2026**; **Reviewers Assigned** con fecha de estado **29/11/2026**.
 - **Segmentación de cerdos:** enviado a *Machine Vision and Applications*; último estado informado *With Editor*.
-- **Maíz y kaki:** consultar sus repositorios para la versión de manuscrito, archivo de evidencias y últimas observaciones editoriales; no se afirma aceptación sin confirmación.
+- **Caqui (kaki):** enviado a *Journal of Food Measurement and Characterization* el **05/12/2026**, ID **SEIN-D-26-05814**; estado **Submitted** (05/12/2026). El trabajo de **maíz** se encuentra publicado en *AgriEngineering* (2026), 8(12), 515.
 
 También se documentan artículos **publicados**, trabajos **aceptados en proceso de producción**, materiales docentes y aplicaciones experimentales. Los estados editoriales se actualizan como registros fechados; no constituyen seguimiento automático en tiempo real.
 
