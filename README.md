@@ -91,13 +91,13 @@ The journal or publishing series is stated for every work. Statuses are **dated 
 
 | Manuscript / research contribution | Journal | Submitted · last confirmed status |
 |:--|:--|:--|
-| **Reliability of deep vision models under cultivar-associated domain shift in rice plant-health classification with exact age matching** | **SN Computer Science** (Springer Nature) | **24 Nov 2026** · **SNCS-D-26-10844** · **Reviewers Assigned** (status date **29 Nov 2026**) · [Repository](https://github.com/Julians30/paddydoctor-cultivar-phenology-shift) |
-| **Experiment Shift in Low-Cost Multisensor Banana Ripeness Classification: Leakage-Safe Diagnosis and a Prospective Per-Band Gain Correction** | **SN Computer Science** (Springer Nature) | **13 Nov 2026** · **SNCS-D-26-10441** · **Reviewers Assigned** (status date **29 Nov 2026**) · [Repository](https://github.com/Julians30/banana-ripeness-experiment-shift) |
-| **Fruit-Disjoint and Matched-Null Validation of Baseline-Referenced Hyperspectral Models for Tracking Persimmon Storage Time** | **Journal of Food Measurement and Characterization** (Springer Nature) | **5 Dec 2026** · **SEIN-D-26-05814** · **Submitted** (status date **5 Dec 2026**) · [Repository & Zenodo](https://github.com/Julians30/persimmon-hsi-longitudinal-tracking) |
+| **Evaluating the added value of image-based pig counting under cross-source shift: evidence from three instance segmentation models** | **SN Computer Science** (Springer Nature) | **29 Dec 2026** · **SNCS-D-26-12495** · **New Submission** (status date **29 Dec 2026**) · [Repository](https://github.com/Julians30/pig-instance-segmentation-reliability) · [Count analysis code](https://doi.org/10.5281/zenodo.25770755) |
+| **Reliability of deep vision models under cultivar-associated domain shift in rice plant-health classification with exact age matching** | **SN Computer Science** (Springer Nature) | **24 Nov 2026** · **SNCS-D-26-10844** · **Reviewers Assigned** (status date **28 Dec 2026**) · [Repository](https://github.com/Julians30/paddydoctor-cultivar-phenology-shift) |
+| **Experiment Shift in Low-Cost Multisensor Banana Ripeness Classification: Leakage-Safe Diagnosis and a Prospective Per-Band Gain Correction** | **SN Computer Science** (Springer Nature) | **13 Nov 2026** · **SNCS-D-26-10441** · **Reviewers Assigned** (status date **28 Dec 2026**) · [Repository](https://github.com/Julians30/banana-ripeness-experiment-shift) |
 
 **Editorial-title note:** The banana title above is the title shown in the *SN Computer Science* author dashboard. The reproducibility repository retains a longer historical project title.
 
-**Reporting note:** All statuses represent the latest confirmed information available **as of 5 December 2026**. No journal acceptance is inferred merely from reviewer assignment or an editor handling the manuscript. Applications, teaching materials, books and works still in preparation are shown separately below.
+**Reporting note:** All statuses represent the latest confirmed information available **as of 29 December 2026**. No journal acceptance is inferred merely from reviewer assignment or an editor handling the manuscript. Applications, teaching materials, books and works still in preparation are shown separately below.
 
 ### Reproducible projects and prototypes
 
@@ -166,7 +166,7 @@ Los estudios abarcan arroz, frijol, maíz, banano, huevos, cebada, kaki, leche b
 
 El portafolio registra **3 artículos publicados en 2026, 4 aceptados pendientes de publicación y 3 enviados a revistas en evaluación editorial**. También incluye un artículo publicado en 2018, como antecedente científico.
 
-| Investigación | Revista / editorial | Situación al 5 de diciembre de 2026 |
+| Investigación | Revista / editorial | Situación al 29 de diciembre de 2026 |
 |:--|:--|:--|
 | **Maíz: confusión clase–fuente y cambio de dominio** | **AgriEngineering** | **Publicado** (27/11/2026) · [DOI](https://doi.org/10.3390/agriengineering8120515) |
 | **Arroz INIAP: clasificación morfométrica** | **AgriEngineering** | **Publicado** (2026) · [DOI](https://doi.org/10.3390/agriengineering8030100) |
@@ -175,9 +175,9 @@ El portafolio registra **3 artículos publicados en 2026, 4 aceptados pendientes
 | **Huevos: estimación del tiempo de almacenamiento por NIR** | **AgriEngineering** | **Aceptado** |
 | **Frijol y arroz: invariancia geométrica** | **AgriEngineering** | **Aceptado** |
 | **Cebada: validación agrupada con NIR** | **Springer CCIS** (serie editorial, no revista) | **Aceptado** |
+| **Cerdos: valor agregado del conteo por imagen** | **SN Computer Science** | **New Submission** (29/12/2026) · SNCS-D-26-12495 |
 | **Arroz Paddy Doctor: cambio de dominio** | **SN Computer Science** | **Reviewers Assigned** · SNCS-D-26-10844 |
 | **Banano: clasificación multisensor** | **SN Computer Science** | **Reviewers Assigned** · SNCS-D-26-10441 |
-| **Caqui: modelos hiperespectrales** | **Journal of Food Measurement and Characterization** | **Submitted** (05/12/2026) · SEIN-D-26-05814 |
 
 **Antecedente publicado (2018):** *Determination of egg storage time at room temperature using a low-cost NIR spectrometer and machine learning techniques*, **Computers and Electronics in Agriculture**, [DOI 10.1016/j.compag.2017.12.030](https://doi.org/10.1016/j.compag.2017.12.030).
 
@@ -186,5 +186,5 @@ Los títulos completos, fechas editoriales confirmadas, DOI y enlaces a los repo
 **Colaboración:** [Correo institucional](mailto:jcoronel1@utmachala.edu.ec) · [ORCID](https://orcid.org/0000-0002-7883-5388) · [Repositorio de publicaciones](PUBLICATIONS.bib).
 
 <div align="center">
-  <sub>Research profile updated 5 December 2026 · Editorial statuses are dated snapshots from the author dashboard, not live tracking.</sub>
+  <sub>Research profile updated 29 December 2026 · Editorial statuses are dated snapshots from the author dashboard, not live tracking.</sub>
 </div>
